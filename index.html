@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automobile Website</title>
+  <style>
+    
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.hero {
+    background: url('bike.jpg') no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero a {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ff6600;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.hero a:hover {
+    background-color: #d74705;
+    box-shadow: 0 0 20px #000000;
+    color: white;
+}
+
+.models {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.bike-list {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.bike {
+    width: 30%;
+    margin-bottom: 20px;
+}
+
+.bike img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about,
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.contact form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact form input,
+.contact form textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.contact form button {
+    padding: 10px;
+    font-size: 18px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+
+@media (max-width: 1024px) {
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .bike {
+        width: 45%; 
+    }
+}
+
+
+@media (max-width: 767px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    header nav ul li {
+        margin: 10px 0;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .bike {
+        width: 100%; 
+    }
+
+    .bike img {
+        height: 200px; 
+    }
+
+    .contact form {
+        width: 90%; 
+    }
+}
+
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero a {
+        font-size: 16px;
+        padding: 8px 16px;
+    }
+
+    .bike img {
+        height: 150px; 
+    }
+}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Daksha Motors</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+       
+        <li><a href="about.html">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Welcome to Daksha Motors</h1>
+    <p>Your journey begins here. Explore our latest bike models.</p>
+    <a href="explore.html" class="btn">Explore More</a>
+  </section>
+
+  <section id="models" class="models">
+    <h2>Our collections</h2>
+    <div class="bike-list">
+      <div class="bike">
+        <img src="bike1.jpg" alt="bike Model 1">
+        <h3>YAMAHA R15</h3>
+        <p>known for its sleek design.</p>
+      </div>
+      <div class="bike">
+        <img src="bike2.jpg" alt="bike Model 2">
+        <h3>Aprilia RS457</h3>
+        <p> built for agility and style.</p>
+      </div>
+      <div class="bike">
+        <img src="bike3.jpg" alt="bike Model 3">
+        <h3>KTM RC </h3>
+        <p>sharp handling, powerful acceleration, and aggressive styling.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We are a leading automobile company dedicated to providing the best vehicles for our customers. Our mission is to innovate and deliver high-quality cars that meet your needs.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2023 AutoWorld. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

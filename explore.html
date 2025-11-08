@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Cards Layout</title>
+    <style>
+    
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  header .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+  }
+  
+  header nav ul li {
+    margin-left: 20px;
+  }
+  
+  header nav ul li a {
+    color: #fff;
+    text-decoration: none;
+  }
+  header nav ul li a:hover{
+    background-color: black;
+    color:white;
+    padding: 10PX 20PX; 
+    border-radius: 5px;
+  }
+
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; 
+    justify-content: center;
+}
+
+/* Card Styling */
+.card {
+    background-color: ffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: calc(33.33% - 20px); 
+    max-width: 300px; 
+    transition: transform 0.3s ease;
+    margin-top: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; 
+}
+
+
+.card-details {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-details h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.card-details p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+
+@media (max-width: 768px) {
+    .card {
+        width: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%; 
+    }
+}
+    </style>
+    
+</head>
+<body>
+    <header>
+        <div class="logo">Daksha Motors</div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+           
+            <li><a href="about.html">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+    
+    <div class="container">
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="bike.jpg" alt="Image 1">
+            <div class="card-details">
+                <h3>BMW S1000RR</h3>
+                <p>The BMW S1000RR is a high-performance superbike known for its powerful engine, advanced electronics, and razor-sharp handling.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="bike1.jpg" alt="Image 2">
+            <div class="card-details">
+                <h3>YAMAHA R15</h3>
+                <p>The Yamaha R15 is a sporty, performance-oriented motorcycle known for its sleek design, agile handling, and powerful engine inspired by Yamaha’s racing DNA.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="bike2.jpg" alt="Image 3">
+            <div class="card-details">
+                <h3>APRILIA RS457</h3>
+                <p>The Aprilia RS 457 is a lightweight, tech-rich 457 cc sport motorcycle built for agility and style, bringing big-bike DNA into the sub-500 cc category.</p>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <img src="bike3.jpg" alt="Image 4">
+            <div class="card-details">
+                <h3>KTM RC 390</h3>
+                <p>The KTM RC 390 is a high-performance sport bike that combines sharp handling, powerful acceleration, and aggressive styling for an exhilarating riding experience.</p>
+            </div>
+        </div>
+        <!-- <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Image 1">
+            <div class="card-details">
+                <h3>Image Title 1</h3>
+                <p>This is a description for the first image. It can contain details about the image.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Image 1">
+            <div class="card-details">
+                <h3>Image Title 1</h3>
+                <p>This is a description for the first image. It can contain details about the image.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Image 1">
+            <div class="card-details">
+                <h3>Image Title 1</h3>
+                <p>This is a description for the first image. It can contain details about the image.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Image 1">
+            <div class="card-details">
+                <h3>Image Title 1</h3>
+                <p>This is a description for the first image. It can contain details about the image.</p>
+            </div>
+        </div> -->
+        <!-- Add more cards as needed -->
+    </div>
+</body>
+</html>

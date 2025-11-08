@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Automobile Website</title>
+    <style>
+        /* General Styles */
+    /* General styles for all devices */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav .logo a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+nav .nav-links li {
+    margin-left: 20px;
+}
+
+nav .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav .nav-links a:hover {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* About Section */
+.about-section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-section h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.about-section p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.about-section ul {
+    list-style: disc;
+    margin-left: 20px;
+}
+
+.about-section ul li {
+    margin-bottom: 10px;
+}
+
+/* Team Section */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.team-member {
+    text-align: center;
+}
+
+.team-member img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.team-member h3 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+}
+
+.team-member p {
+    font-size: 16px;
+    color: #777;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+/* Media Queries for Responsiveness */
+
+/* For tablets and small laptops (768px - 1024px) */
+@media (max-width: 1024px) {
+    .about-section h1 {
+        font-size: 32px;
+    }
+
+    .about-section h2 {
+        font-size: 22px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .team-member img {
+        height: 180px;
+    }
+}
+
+/* For mobile devices (up to 767px) */
+@media (max-width: 767px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav .nav-links {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    nav .nav-links li {
+        margin: 10px 0;
+    }
+
+    .about-section h1 {
+        font-size: 28px;
+    }
+
+    .about-section h2 {
+        font-size: 20px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+
+    .team-member img {
+        height: 150px;
+    }
+}
+
+/* For very small mobile devices (up to 480px) */
+@media (max-width: 480px) {
+    .about-section h1 {
+        font-size: 24px;
+    }
+
+    .about-section h2 {
+        font-size: 18px;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .team-member img {
+        height: 120px;
+    }
+
+    .team-member h3 {
+        font-size: 18px;
+    }
+
+    .team-member p {
+        font-size: 14px;
+    }
+}   
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">Daksha Motors</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="explore.html">Vehicles</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="about-content">
+            <h1>About Us</h1>
+            <p>Welcome to <strong>Daksha Motors</strong>, your trusted partner in the world of automobiles. We are dedicated to providing high-quality vehicles and exceptional customer service to bike enthusiasts.</p>
+            <h2>Our Mission</h2>
+            <p>Our mission is to revolutionize the way people experience automobiles. We strive to offer innovative, reliable, and sustainable vehicles that cater to the needs of our diverse customer base.</p>
+            <h2>Our Values</h2>
+            <ul>
+                <li><strong>Quality:</strong> We ensure every vehicle meets the highest standards of performance and safety.</li>
+                <li><strong>Innovation:</strong> We embrace cutting-edge technology to deliver futuristic driving experiences.</li>
+                <li><strong>Sustainability:</strong> We are committed to reducing our environmental footprint through eco-friendly practices.</li>
+                <li><strong>Customer Satisfaction:</strong> Your satisfaction is our top priority.</li>
+            </ul>
+
+            <h2> Available Items in Our Store</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="team1.jpg" alt="John Doe">
+                    <h3>Helmets – Your First Line of Safety</h3>
+                    <p>A helmet is the most crucial gear for any rider. It protects your head from severe injuries and provides comfort with proper ventilation and padding. Choose from full-face, modular, and open-face helmets for the best protection.</p>
+                </div>
+                <div class="team-member">
+                    <img src="team2.jpg" alt="Jane Smith">
+                    <h3> Riding Gloves – Grip & Protection</h3>
+                    <p>Gloves not only enhance your grip but also protect your hands from impact, cold weather, and abrasion in case of an accident. We offer leather, textile, and armored gloves for maximum safety and comfort.</p>
+                </div>
+                <div class="team-member">
+                    <img src="team3.jpg" alt="Mike Johnson">
+                    <h3>Bike Accessories & Maintenance Kits</h3>
+                    <p>Apart from safety gear, our store offers bike covers, lubricants, toolkits, mobile holders, and other essential accessories to keep your ride smooth and well-maintained.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2023 AutoWorld. All rights reserved.</p>
+    </footer>
+</body>
+</html>
